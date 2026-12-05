@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KADERLING KARANGKETUG - MODE PANTAU</title>
+
+<style>
+:root {
+  --green:#176b45;
+  --green2:#21865a;
+  --light:#eaf5ee;
+  --bg:#f3f6f4;
+  --text:#26352d;
+  --muted:#718078;
+  --border:#dce6df;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+header {
+  background:linear-gradient(120deg,#145b3b,#25875a);
+  color:white;
+  padding:25px 5%;
+}
+.header-inner {
+  max-width:1200px;
+  margin:auto;
+}
+header h1 {
+  margin:0 0 7px;
+  font-size:25px;
+}
+header p {
+  margin:4px 0;
+  font-size:14px;
+  opacity:.92;
+}
+.mode {
+  display:inline-block;
+  margin-top:12px;
+  padding:6px 12px;
+  border-radius:20px;
+  background:#ffffff25;
+  font-size:12px;
+  font-weight:bold;
+}
+main {
+  max-width:1200px;
+  margin:25px auto;
+  padding:0 18px 40px;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+  margin-bottom:22px;
+}
+.card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:19px;
+  box-shadow:0 2px 7px #183b2610;
+}
+.card .label {
+  color:var(--muted);
+  font-size:13px;
+}
+.card .number {
+  font-size:30px;
+  font-weight:bold;
+  color:var(--green);
+  margin-top:9px;
+}
+.panel {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
+  margin-bottom:22px;
+  box-shadow:0 2px 7px #183b260a;
+}
+.section-title {
+  font-size:18px;
+  margin:0 0 16px;
+}
+.filters {
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:10px;
+  margin-bottom:15px;
+}
+input {
+  width:100%;
+  padding:11px 12px;
+  border:1px solid #ccd9d0;
+  border-radius:7px;
+  font-size:14px;
+}
+.table-wrap {
+  overflow-x:auto;
+}
+table {
+  border-collapse:collapse;
+  width:100%;
+  min-width:760px;
+  font-size:13px;
+}
+th,td {
+  border-bottom:1px solid var(--border);
+  padding:12px 10px;
+  text-align:left;
+  vertical-align:top;
+}
+th {
+  background:#f0f6f2;
+  color:#385444;
+}
+button {
+  border:0;
+  border-radius:7px;
+  padding:9px 13px;
+  cursor:pointer;
+  font-size:13px;
+  font-weight:bold;
+}
+.btn-detail {
+  background:#e7f1fb;
+  color:#245d91;
+}
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+}
+.badge {
+  display:inline-block;
+  padding:4px 8px;
+  border-radius:20px;
+  background:var(--light);
+  color:var(--green);
+  font-size:11px;
+}
+.empty {
+  text-align:center;
+  color:var(--muted);
+  padding:25px;
+}
+.status {
+  margin-top:12px;
+  font-size:13px;
+  color:var(--muted);
+}
+.detail {
+  display:none;
+  margin-top:22px;
+  padding:20px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  background:#f8fbf9;
+}
+.detail h3 {
+  color:var(--green);
+  margin-top:0;
+}
+.detail-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+.detail-item {
+  background:white;
+  padding:12px;
+  border-radius:7px;
+  border:1px solid var(--border);
+}
+.detail-item small {
+  color:var(--muted);
+  display:block;
+  margin-bottom:5px;
+}
+.uraian {
+  white-space:pre-wrap;
+  line-height:1.6;
+}
+.galeri {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-top:15px;
+}
+.galeri img {
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  border-radius:8px;
+  border:1px solid var(--border);
+  cursor:pointer;
+  background:#eee;
+}
+.foto-kosong {
+  color:var(--muted);
+  font-size:13px;
+}
+footer {
+  text-align:center;
+  padding:20px;
+  color:var(--muted);
+  font-size:12px;
+}
+@media(max-width:700px) {
+  header h1 {font-size:21px}
+  .cards {grid-template-columns:1fr}
+  .filters {grid-template-columns:1fr}
+  .detail-grid {grid-template-columns:1fr}
+  .galeri {grid-template-columns:repeat(2,1fr)}
+  .panel {padding:16px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <h1>🌿 KADERLING KELURAHAN KARANGKETUG</h1>
+    <p>Sistem Informasi Kegiatan Kader Pelestarian Lingkungan</p>
+    <p>Kota Pasuruan</p>
+    <span class="mode">👁 MODE PANTAU · HANYA BACA</span>
+  </div>
+</header>
+
+<main>
+
+  <div class="cards">
+    <div class="card">
+      <div class="label">Total Kegiatan</div>
+      <div class="number" id="totalKegiatan">0</div>
+    </div>
+    <div class="card">
+      <div class="label">Total Peserta</div>
+      <div class="number" id="totalPeserta">0</div>
+    </div>
+  </div>
+
+  <section class="panel">
+    <h2 class="section-title">📋 Daftar Kegiatan Kaderling</h2>
+
+    <div class="filters">
+      <input type="search" id="cari"
+        placeholder="Cari nama kegiatan atau lokasi...">
+      <input type="month" id="filterBulan">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Tanggal</th>
+            <th>Kelurahan</th>
+            <th>Nama Kegiatan</th>
+            <th>Lokasi</th>
+            <th>Peserta</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="tabelKegiatan">
+          <tr>
+            <td colspan="7" class="empty">Memuat data...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="status" id="statusData"></div>
+
+    <div class="detail" id="detailPanel">
+      <h3 id="detailJudul">Detail Kegiatan</h3>
+
+      <div class="detail-grid">
+        <div class="detail-item">
+          <small>Tanggal Kegiatan</small>
+          <strong id="detailTanggal">-</strong>
+        </div>
+
+        <div class="detail-item">
+          <small>Kelurahan</small>
+          <strong id="detailKelurahan">-</strong>
+        </div>
+
+        <div class="detail-item">
+          <small>Lokasi</small>
+          <strong id="detailLokasi">-</strong>
+        </div>
+
+        <div class="detail-item">
+          <small>Jumlah Peserta</small>
+          <strong id="detailPeserta">-</strong>
+        </div>
+      </div>
+
+      <h4>Uraian Kegiatan</h4>
+      <p class="uraian" id="detailUraian">-</p>
+
+      <h4>📷 Dokumentasi Kegiatan</h4>
+      <div class="galeri" id="galeriFoto"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  KADERLING Kelurahan Karangketug · Kota Pasuruan
+  <br>Mode Pantau · Hanya untuk melihat data kegiatan
+</footer>
+
+<script>
+const API = './data';
+let semuaKegiatan = [];
+
+const el = id => document.getElementById(id);
+
+function aman(teks) {
+  return String(teks ?? '').replace(/[&<>"']/g, karakter => ({
+    '&':'&amp;',
+    '<':'&lt;',
+    '>':'&gt;',
+    '"':'&quot;',
+    "'":'&#39;'
+  })[karakter]);
+}
+
+function formatTanggal(tanggal) {
+  if (!tanggal) return '-';
+
+  const bagian = tanggal.split('-');
+
+  if (bagian.length !== 3) return tanggal;
+
+  return bagian[2] + '-' + bagian[1] + '-' + bagian[0];
+}
+
+async function ambilData() {
+  el('statusData').textContent =
+    'Mengambil data dari server...';
+
+  try {
+    const response = await fetch(API + '/data', {
+      cache:'no-store'
+    });
+
+    if (!response.ok) {
+      throw new Error('Gagal mengambil data');
+    }
+
+    const data = await response.json();
+
+    semuaKegiatan = Array.isArray(data.kegiatan)
+      ? data.kegiatan : [];
+
+    perbaruiDashboard();
+    tampilkanKegiatan();
+
+    el('statusData').textContent =
+      'Data berhasil dimuat · ' +
+      semuaKegiatan.length + ' kegiatan';
+
+  } catch (error) {
+    el('statusData').textContent =
+      'Tidak dapat mengambil data. Periksa server Mode Pantau.';
+
+    el('tabelKegiatan').innerHTML =
+      '<tr><td colspan="7" class="empty">Gagal memuat data.</td></tr>';
+  }
+}
+
+function perbaruiDashboard() {
+  const total = semuaKegiatan.length;
+
+  const peserta = semuaKegiatan.reduce(
+    (jumlah, item) =>
+      jumlah + (Number(item.jumlah_peserta) || 0),
+    0
+  );
+
+  el('totalKegiatan').textContent = total;
+
+  el('totalPeserta').textContent =
+    peserta.toLocaleString('id-ID');
+}
+
+function tampilkanKegiatan() {
+  const kata = el('cari').value.toLowerCase().trim();
+  const bulan = el('filterBulan').value;
+
+  const hasil = semuaKegiatan
+    .filter(item => {
+      const cocokKata =
+        (item.nama_kegiatan || '').toLowerCase().includes(kata) ||
+        (item.lokasi || '').toLowerCase().includes(kata);
+
+      const cocokBulan =
+        !bulan || (item.tanggal || '').startsWith(bulan);
+
+      return cocokKata && cocokBulan;
+    })
+    .sort((a,b) =>
+      (b.tanggal || '').localeCompare(a.tanggal || '')
+    );
+
+  if (hasil.length === 0) {
+    el('tabelKegiatan').innerHTML =
+      '<tr><td colspan="7" class="empty">Belum ada kegiatan yang sesuai.</td></tr>';
+
+    return;
+  }
+
+  el('tabelKegiatan').innerHTML = hasil.map((item,index) => `
+    <tr>
+      <td>${index + 1}</td>
+      <td>${formatTanggal(aman(item.tanggal))}</td>
+      <td><span class="badge">${aman(item.kelurahan)}</span></td>
+      <td><strong>${aman(item.nama_kegiatan)}</strong></td>
+      <td>${aman(item.lokasi)}</td>
+      <td>${Number(item.jumlah_peserta) || 0}</td>
+      <td>
+        <div class="actions">
+          <button class="btn-detail"
+            onclick="lihatDetail('${aman(item.id)}')">
+            👁 Detail
+          </button>
+        </div>
+      </td>
+    </tr>
+  `).join('');
+}
+
+function lihatDetail(id) {
+  const item = semuaKegiatan.find(k => k.id === id);
+
+  if (!item) return;
+
+  el('detailJudul').textContent =
+    '📋 ' + (item.nama_kegiatan || 'Detail Kegiatan');
+
+  el('detailTanggal').textContent =
+    formatTanggal(item.tanggal);
+
+  el('detailKelurahan').textContent =
+    item.kelurahan || '-';
+
+  el('detailLokasi').textContent =
+    item.lokasi || '-';
+
+  el('detailPeserta').textContent =
+    (Number(item.jumlah_peserta) || 0) + ' orang';
+
+  el('detailUraian').textContent =
+    item.uraian || 'Tidak ada uraian.';
+
+  const foto = Array.isArray(item.fotos)
+    ? item.fotos : [];
+
+  if (foto.length) {
+    el('galeriFoto').innerHTML = foto.map((gambar, index) => `
+      <img
+        src="${aman('.' + gambar.url)}"
+        alt="Foto kegiatan ${index + 1}"
+        title="${aman(gambar.namaAsli || 'Foto kegiatan')}"
+        loading="lazy"
+        onclick="bukaFoto('${aman('.' + gambar.url)}')"
+      >
+    `).join('');
+  } else {
+    el('galeriFoto').innerHTML =
+      '<p class="foto-kosong">Belum ada dokumentasi foto.</p>';
+  }
+
+  el('detailPanel').style.display = 'block';
+
+  el('detailPanel').scrollIntoView({
+    behavior:'smooth',
+    block:'start'
+  });
+}
+
+function bukaFoto(url) {
+  window.open(url, '_blank', 'noopener');
+}
+
+el('cari').addEventListener('input', tampilkanKegiatan);
+
+el('filterBulan').addEventListener(
+  'change',
+  tampilkanKegiatan
+);
+
+// Muat data pertama kali
+ambilData();
+
+// Perbarui data otomatis setiap 30 detik
+setInterval(ambilData, 30000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+{
+  "aplikasi": "KADERLING KELURAHAN KARANGKETUG",
+  "versi": "1.0",
+  "kecamatan": "Gadingrejo",
+  "kota": "Pasuruan",
+  "kelurahan": [
+    "Karangketug"
+  ],
+  "kegiatan": [
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-12-04",
+      "nama_kegiatan": "Kerja bakti lingkungan",
+      "lokasi": "Kelurahan karangketug",
+      "uraian": "Bersih2 di area Karangkitri dan panen tomat",
+      "jumlah_peserta": 4,
+      "id": "f1f51acf-1c9e-492b-90d2-64c257c1db4c",
+      "dibuatPada": "2026-12-04T06:52:36",
+      "fotos": [
+        {
+          "filename": "6f424a39-fca6-43e2-adb2-66190f6dc26b.jpg",
+          "url": "/foto/6f424a39-fca6-43e2-adb2-66190f6dc26b.jpg",
+          "namaAsli": "20250602_120556.jpg",
+          "ukuran": 3024483
+        },
+        {
+          "filename": "9756adf8-4443-4b34-b466-ce444e7f36d6.png",
+          "url": "/foto/9756adf8-4443-4b34-b466-ce444e7f36d6.png",
+          "namaAsli": "20230910_084805.png",
+          "ukuran": 4100023
+        },
+        {
+          "filename": "8e4d0757-e6c8-4d3d-8a7b-fbeb371570ee.png",
+          "url": "/foto/8e4d0757-e6c8-4d3d-8a7b-fbeb371570ee.png",
+          "namaAsli": "20230903_155630.png",
+          "ukuran": 4715155
+        },
+        {
+          "filename": "f5a48d25-2403-46cd-b95a-af387881e4e6.jpg",
+          "url": "/foto/f5a48d25-2403-46cd-b95a-af387881e4e6.jpg",
+          "namaAsli": "20250512_075530.jpg",
+          "ukuran": 4790517
+        },
+        {
+          "filename": "7780bbee-6dde-44d8-9cc1-0c71a648f427.jpg",
+          "url": "/foto/7780bbee-6dde-44d8-9cc1-0c71a648f427.jpg",
+          "namaAsli": "20250512_070826.jpg",
+          "ukuran": 2963561
+        },
+        {
+          "filename": "e14d6a73-5fc8-4fec-be04-c0cd0777a839.jpg",
+          "url": "/foto/e14d6a73-5fc8-4fec-be04-c0cd0777a839.jpg",
+          "namaAsli": "20240720_205405.jpg",
+          "ukuran": 2464607
+        },
+        {
+          "filename": "3feb02ca-1686-475c-8ad0-33aac1fcabc9.png",
+          "url": "/foto/3feb02ca-1686-475c-8ad0-33aac1fcabc9.png",
+          "namaAsli": "Kartu Idul Fitri 1446 H.png",
+          "ukuran": 2902970
+        },
+        {
+          "filename": "0d82d243-4c4c-4708-b272-405a5644fb64.jpg",
+          "url": "/foto/0d82d243-4c4c-4708-b272-405a5644fb64.jpg",
+          "namaAsli": "20250119_120349.jpg",
+          "ukuran": 2476332
+        },
+        {
+          "filename": "86c87be1-f4d8-4b06-9285-6ff050dbbc7b.jpg",
+          "url": "/foto/86c87be1-f4d8-4b06-9285-6ff050dbbc7b.jpg",
+          "namaAsli": "20250119_120328.jpg",
+          "ukuran": 2013739
+        },
+        {
+          "filename": "3f167f82-19b4-42d8-a68f-1991727127ad.jpg",
+          "url": "/foto/3f167f82-19b4-42d8-a68f-1991727127ad.jpg",
+          "namaAsli": "20250119_112228.jpg",
+          "ukuran": 4097180
+        }
+      ],
+      "diubahPada": "2026-12-04T20:35:08"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-12-03",
+      "nama_kegiatan": "Kerja bakti lingkungan sekitar",
+      "lokasi": "KRPL",
+      "uraian": "Penanaman lombok bersama terong",
+      "jumlah_peserta": 5,
+      "id": "da6d111c-5fe5-4e7d-b3a0-7249062078c0",
+      "dibuatPada": "2026-12-04T14:43:15",
+      "fotos": [
+        {
+          "filename": "5b62cfb1-09eb-462e-9450-8297e385d41d.jpg",
+          "url": "/foto/5b62cfb1-09eb-462e-9450-8297e385d41d.jpg",
+          "namaAsli": "20260327_104002.jpg",
+          "ukuran": 2647217
+        },
+        {
+          "filename": "10702cf8-487d-418a-a704-3b5206366a61.jpg",
+          "url": "/foto/10702cf8-487d-418a-a704-3b5206366a61.jpg",
+          "namaAsli": "20260324_134257.jpg",
+          "ukuran": 2896883
+        },
+        {
+          "filename": "03856465-051e-499b-bd92-0661ca25c76c.jpg",
+          "url": "/foto/03856465-051e-499b-bd92-0661ca25c76c.jpg",
+          "namaAsli": "20260324_134246.jpg",
+          "ukuran": 2857211
+        },
+        {
+          "filename": "d4ae5093-e31c-46dc-b106-839c0a8557b9.jpg",
+          "url": "/foto/d4ae5093-e31c-46dc-b106-839c0a8557b9.jpg",
+          "namaAsli": "20260324_134222.jpg",
+          "ukuran": 2904824
+        },
+        {
+          "filename": "ba38bce1-c605-476d-aa6b-961f20aedf6f.jpg",
+          "url": "/foto/ba38bce1-c605-476d-aa6b-961f20aedf6f.jpg",
+          "namaAsli": "20260507_081918.jpg",
+          "ukuran": 3121993
+        },
+        {
+          "filename": "bd696148-0998-4bd2-9275-7f43fadcc7d0.jpg",
+          "url": "/foto/bd696148-0998-4bd2-9275-7f43fadcc7d0.jpg",
+          "namaAsli": "20260507_081821.jpg",
+          "ukuran": 3472214
+        },
+        {
+          "filename": "f80fbb6b-9b42-4dd2-8208-30c9a682d4bf.jpg",
+          "url": "/foto/f80fbb6b-9b42-4dd2-8208-30c9a682d4bf.jpg",
+          "namaAsli": "20260505_065740.jpg",
+          "ukuran": 4334027
+        },
+        {
+          "filename": "fb899a8b-34f8-4b5f-8cb0-90e41dac9f52.jpg",
+          "url": "/foto/fb899a8b-34f8-4b5f-8cb0-90e41dac9f52.jpg",
+          "namaAsli": "20260505_065734.jpg",
+          "ukuran": 3512656
+        },
+        {
+          "filename": "b1211132-e962-4af7-b40c-b7f2379821d3.jpg",
+          "url": "/foto/b1211132-e962-4af7-b40c-b7f2379821d3.jpg",
+          "namaAsli": "20260505_063819.jpg",
+          "ukuran": 4115170
+        }
+      ],
+      "diubahPada": "2026-12-05T22:16:05"
+    }
+  ]
+}
