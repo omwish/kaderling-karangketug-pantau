@@ -13,7 +13,7 @@
       "nama_kegiatan": "Pertemuan rutin Kader Lingkungan",
       "lokasi": "Kelurahan Pekuncen, Panggungrejo",
       "uraian": "Pemilihan ketua Koordinator Kecamatan dan pak Yulio terpilih sebagai Korcam nya.",
-      "jumlah_peserta": 2,
+      "jumlah_peserta": 1,
       "id": "6432d7b2-ae6d-42dd-bc16-6d746e969d0c",
       "dibuatPada": "2026-12-06T12:23:36",
       "fotos": [
@@ -48,7 +48,7 @@
           "ukuran": 141218
         }
       ],
-      "diubahPada": "2026-12-06T15:54:38"
+      "diubahPada": "2026-12-06T17:08:41"
     },
     {
       "kelurahan": "Karangketug",
@@ -98,6 +98,55 @@
         }
       ],
       "diubahPada": "2026-12-06T15:28:51"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-11-04",
+      "nama_kegiatan": "Titik Pantau Adipura 2026",
+      "lokasi": "Bank Sampah Kraton Indah",
+      "uraian": "Kedatangan Tim Verifikasi Adipura 2026 dari Kementrian Lingkungan Hidup ke Bank Sampah bersama dengan staff Kelurahan Karangketug, ketua RW 04, ketua2 RT dan para Kaderling Karangketug",
+      "jumlah_peserta": 8,
+      "id": "d9b7274f-482c-4ae9-8b59-817c811bdb86",
+      "dibuatPada": "2026-12-06T17:19:51",
+      "fotos": [
+        {
+          "filename": "9288bdc0-0f10-4a94-a33f-a19b7ad4cd61.jpg",
+          "url": "/foto/9288bdc0-0f10-4a94-a33f-a19b7ad4cd61.jpg",
+          "namaAsli": "photo_1_2026-12-06_17-13-23.jpg",
+          "ukuran": 273114
+        },
+        {
+          "filename": "5020f724-fe36-4ff6-86ef-2e56f8048218.jpg",
+          "url": "/foto/5020f724-fe36-4ff6-86ef-2e56f8048218.jpg",
+          "namaAsli": "photo_5_2026-12-06_17-13-23.jpg",
+          "ukuran": 289926
+        },
+        {
+          "filename": "ee0ffc59-2b34-4f38-9514-d4e0296ccacc.jpg",
+          "url": "/foto/ee0ffc59-2b34-4f38-9514-d4e0296ccacc.jpg",
+          "namaAsli": "photo_4_2026-12-06_17-13-23.jpg",
+          "ukuran": 357119
+        },
+        {
+          "filename": "ca522d74-d352-42a2-8d1b-edd1751d4299.jpg",
+          "url": "/foto/ca522d74-d352-42a2-8d1b-edd1751d4299.jpg",
+          "namaAsli": "photo_3_2026-12-06_17-13-23.jpg",
+          "ukuran": 162941
+        },
+        {
+          "filename": "57fd3237-dce5-4a77-a9a5-92dca8a66f70.jpg",
+          "url": "/foto/57fd3237-dce5-4a77-a9a5-92dca8a66f70.jpg",
+          "namaAsli": "photo_2_2026-12-06_17-13-23.jpg",
+          "ukuran": 309011
+        },
+        {
+          "filename": "2b134c41-098f-4637-a7aa-f15c782c9916.jpg",
+          "url": "/foto/2b134c41-098f-4637-a7aa-f15c782c9916.jpg",
+          "namaAsli": "photo_6_2026-12-06_17-13-23.jpg",
+          "ukuran": 84073
+        }
+      ],
+      "diubahPada": "2026-12-06T17:20:42"
     }
   ]
 }
