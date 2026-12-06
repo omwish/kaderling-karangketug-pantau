@@ -264,7 +264,6 @@ footer {
           <tr>
             <th>No.</th>
             <th>Tanggal</th>
-            <th>Kelurahan</th>
             <th>Nama Kegiatan</th>
             <th>Lokasi</th>
             <th>Peserta</th>
@@ -273,7 +272,7 @@ footer {
         </thead>
         <tbody id="tabelKegiatan">
           <tr>
-            <td colspan="7" class="empty">Memuat data...</td>
+            <td colspan="6" class="empty">Memuat data...</td>
           </tr>
         </tbody>
       </table>
@@ -377,7 +376,7 @@ async function ambilData() {
       'Tidak dapat mengambil data. Periksa server Mode Pantau.';
 
     el('tabelKegiatan').innerHTML =
-      '<tr><td colspan="7" class="empty">Gagal memuat data.</td></tr>';
+      '<tr><td colspan="6" class="empty">Gagal memuat data.</td></tr>';
   }
 }
 
@@ -417,7 +416,7 @@ function tampilkanKegiatan() {
 
   if (hasil.length === 0) {
     el('tabelKegiatan').innerHTML =
-      '<tr><td colspan="7" class="empty">Belum ada kegiatan yang sesuai.</td></tr>';
+      '<tr><td colspan="6" class="empty">Belum ada kegiatan yang sesuai.</td></tr>';
 
     return;
   }
@@ -426,7 +425,6 @@ function tampilkanKegiatan() {
     <tr>
       <td>${index + 1}</td>
       <td>${formatTanggal(aman(item.tanggal))}</td>
-      <td><span class="badge">${aman(item.kelurahan)}</span></td>
       <td><strong>${aman(item.nama_kegiatan)}</strong></td>
       <td>${aman(item.lokasi)}</td>
       <td>${Number(item.jumlah_peserta) || 0}</td>
