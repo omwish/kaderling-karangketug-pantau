@@ -147,6 +147,79 @@
         }
       ],
       "diubahPada": "2026-12-06T20:51:44"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-11-01",
+      "nama_kegiatan": "Kerja Bakti Lingkungan",
+      "lokasi": "Perumahan Graha Indah,Krapyakrejo, Kec. Gadingrejo",
+      "uraian": "Kerja bakti bersama Kaderling,Gadingrejo, Tim 12, Tim Bank Sampah Kraton Indah dan warga Perumahan Graha Indah dalam rangka persiapan perumahan ditetapkan sebagai titik pantau Adipura 2026.",
+      "jumlah_peserta": 2,
+      "id": "6563c080-af8c-496f-bfce-5d7e43e0099b",
+      "dibuatPada": "2026-12-07T07:28:42",
+      "fotos": [
+        {
+          "filename": "6f509056-70e7-44ed-8aea-c539323072ac.jpg",
+          "url": "/foto/6f509056-70e7-44ed-8aea-c539323072ac.jpg",
+          "namaAsli": "photo_1_2026-12-07_07-20-42.jpg",
+          "ukuran": 245274
+        },
+        {
+          "filename": "138f8c79-7602-40c0-b671-b79fd386403d.jpg",
+          "url": "/foto/138f8c79-7602-40c0-b671-b79fd386403d.jpg",
+          "namaAsli": "photo_6_2026-12-07_07-20-42.jpg",
+          "ukuran": 327688
+        },
+        {
+          "filename": "a6a8e87b-4cfc-40f2-8a02-64e73e5c5ef7.jpg",
+          "url": "/foto/a6a8e87b-4cfc-40f2-8a02-64e73e5c5ef7.jpg",
+          "namaAsli": "photo_5_2026-12-07_07-20-42.jpg",
+          "ukuran": 280209
+        },
+        {
+          "filename": "e4e8b222-1030-478c-8c1a-f0ccb6d641b8.jpg",
+          "url": "/foto/e4e8b222-1030-478c-8c1a-f0ccb6d641b8.jpg",
+          "namaAsli": "photo_4_2026-12-07_07-20-42.jpg",
+          "ukuran": 222655
+        },
+        {
+          "filename": "70facd5b-cb76-477c-9647-e8fe045bebd4.jpg",
+          "url": "/foto/70facd5b-cb76-477c-9647-e8fe045bebd4.jpg",
+          "namaAsli": "photo_3_2026-12-07_07-20-42.jpg",
+          "ukuran": 223961
+        },
+        {
+          "filename": "5156976c-f1a9-4de0-ab0e-9cb1f63b01aa.jpg",
+          "url": "/foto/5156976c-f1a9-4de0-ab0e-9cb1f63b01aa.jpg",
+          "namaAsli": "photo_2_2026-12-07_07-20-42.jpg",
+          "ukuran": 212861
+        },
+        {
+          "filename": "d7f9f7f9-c38d-4f06-8e73-2bb2f6791dd4.jpg",
+          "url": "/foto/d7f9f7f9-c38d-4f06-8e73-2bb2f6791dd4.jpg",
+          "namaAsli": "photo_10_2026-12-07_07-20-42.jpg",
+          "ukuran": 301108
+        },
+        {
+          "filename": "5828ee78-13d4-4783-8fe9-178572105652.jpg",
+          "url": "/foto/5828ee78-13d4-4783-8fe9-178572105652.jpg",
+          "namaAsli": "photo_9_2026-12-07_07-20-42.jpg",
+          "ukuran": 175356
+        },
+        {
+          "filename": "feee19fd-8a9a-423b-a646-e74df0364d18.jpg",
+          "url": "/foto/feee19fd-8a9a-423b-a646-e74df0364d18.jpg",
+          "namaAsli": "photo_8_2026-12-07_07-20-42.jpg",
+          "ukuran": 204634
+        },
+        {
+          "filename": "07b79d77-5765-4e34-8822-c5b3a30ebc7e.jpg",
+          "url": "/foto/07b79d77-5765-4e34-8822-c5b3a30ebc7e.jpg",
+          "namaAsli": "photo_7_2026-12-07_07-20-42.jpg",
+          "ukuran": 300103
+        }
+      ],
+      "diubahPada": "2026-12-07T07:29:23"
     }
   ]
 }
